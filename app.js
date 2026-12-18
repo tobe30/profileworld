@@ -123,7 +123,7 @@ function showProperty(slug, imageOverride) {
   document.getElementById('modalLocation').textContent = `⌖  ${p.location}`;
   document.getElementById('modalPrice').textContent = p.price;
   document.getElementById('modalDetails').textContent = p.details;
-  document.getElementById('modalWhatsapp').textContent = 'Email Zita Holdings about this property';
+  document.getElementById('modalWhatsapp').textContent = 'Email Profilledworld Homes about this property';
   document.getElementById('modalWhatsapp').href = `mailto:zitaholdings311@gmail.com?subject=${encodeURIComponent(`Inquiry: ${p.title}`)}`;
   modal.show();
 }

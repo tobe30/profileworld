@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Profilledworld Homes</title>
+  <desc id="desc">A clean skyline and roof emblem in copper and limestone on espresso.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="#272321"/>
+  <rect x="10" y="10" width="108" height="108" rx="19" fill="none" stroke="#b56f4c" stroke-width="1.5"/>
+  <path d="M22 60 64 27l42 33" fill="none" stroke="#d8aa8c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 65h20v38H27zM53 48h27v55H53zM86 59h16v44H86z" fill="#f4efe8"/>
+  <path d="M31 72h5v6h-5zm0 13h5v6h-5zm29-25h6v7h-6zm12 0h5v7h-5zM60 74h6v7h-6zm12 0h5v7h-5zm19-6h5v7h-5zm0 13h5v7h-5z" fill="#b56f4c"/>
+  <path d="M22 104h84" stroke="#d8aa8c" stroke-width="2" stroke-linecap="round"/>
+</svg>
